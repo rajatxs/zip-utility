@@ -1,37 +1,79 @@
 # Zipper 🗃
 
-Basic file archiving utility.
+Zipper is a lightweight command-line utility that helps you quickly create ZIP archives of your project directories with support for file exclusion patterns and custom output filenames.
+
+## Features
+
+- 📦 Create ZIP archives with a single command
+- 🚫 Exclude files/directories using glob patterns
+- 🏷️ Custom output filenames
+- 📁 Recursively archives directories
+- 🛠️ Simple and intuitive CLI interface
 
 ## Requirements
 
-- [Node.js 18](https://nodejs.org/en/download)
+- Node.js 18 or higher
+- npm or yarn package manager
 
 ## Installation
 
-Install **Zipper** globally on your system.
+Install Zipper globally on your system:
 
-```shell
-npm i -g @rxpm/zipper
+```bash
+npm install -g @rxpm/zipper
+# or
+yarn global add @rxpm/zipper
 ```
 
 ## Usage
 
-Generate a ZIP archive with default options.
+### Basic Usage
 
-```shell
+Create a ZIP archive of the current directory:
+
+```bash
 zipper
 ```
+This will create a zip file named `[current-directory-name]_[timestamp].zip`
 
-Exclude specific files or directories by using the `--exclude` or `-e` flag.
+### Exclude Files/Directories
 
-```shell
-zipper --exclude node_modules build .env
+Exclude specific files or directories using the `--exclude` or `-e` flag:
+
+```bash
+zipper --exclude node_modules .git .env
 ```
 
-Customize the output file name by using the `--outfile` or `-o` flag.
+Multiple exclusions can be provided as space-separated values.
 
-```shell
-zipper --outfile node-app.zip
+### Custom Output Filename
+
+Specify a custom output filename with `--outfile` or `-o`:
+
+```bash
+zipper --outfile my-archive.zip
 ```
 
-For more information or inquiries, please contact the project owner: Rajat (rajatxt@proton.me)
+### Combine Options
+
+You can combine options for more control:
+
+```bash
+zipper --exclude node_modules dist --outfile production.zip
+```
+
+## Examples
+
+1. Archive current directory with common exclusions:
+```bash
+zipper --exclude node_modules dist .git .env
+```
+
+2. Create a production-ready archive:
+```bash
+zipper --exclude node_modules tests --outfile app-production.zip
+```
+
+## License
+
+ISC © [Rajat Sharma](https://gitlab.com/rajatxs)
