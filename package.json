@@ -1,22 +1,31 @@
 {
-  "name": "@rxpm/zipper",
-  "version": "1.0.0",
-  "description": "Simple file archive utility",
-  "main": "zipper.js",
-  "preferGlobal": true,
-  "bin": {
-    "zipper": "zipper.js"
-  },
-  "type": "module",
-  "keywords": ["zipper", "zip"],
-  "author": {
-    "name": "Rajat Sharma",
-    "email": "rajatxt@proton.me",
-    "url": "https://github.com/rajatxs"
-  },
-  "license": "ISC",
-  "dependencies": {
-    "adm-zip": "^0.5.10",
-    "commander": "^11.1.0"
-  }
+    "name": "@rxpm/zipper",
+    "version": "1.1.0",
+    "description": "Simple file archive utility",
+    "main": "zipper.js",
+    "license": "ISC",
+    "type": "module",
+    "preferGlobal": true,
+    "markdown": "standard",
+    "homepage": "https://gitlab.com/rajatxs/zip-utility",
+    "bin": {
+        "zipper": "zipper.js"
+    },
+    "keywords": [
+        "zipper",
+        "zip"
+    ],
+    "author": {
+        "name": "Rajat Sharma",
+        "email": "rajatxt@proton.me",
+        "url": "https://gitlab.com/rajatxs"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://gitlab.com/rajatxs/zip-utility.git"
+    },
+    "dependencies": {
+        "adm-zip": "^0.5.10",
+        "commander": "^11.1.0"
+    }
 }
